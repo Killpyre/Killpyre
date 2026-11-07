@@ -1,26 +1,26 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Syne+Mono&pause=1000&color=f0c9b2&center=true&vCenter=true&width=435&lines=The+stars+collide+when+you+and+i" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Syne+Mono&pause=1000&color=a2adae&center=true&vCenter=true&width=435&lines=The+stars+collide+when+you+and+i" alt="Typing SVG" /></a>
 </p>
 
 ![views](https://komarev.com/ghpvc/?username=killer&label=LV&color=710C04&style=plastic&abbreviated=true)
 
 
-![](https://github.com/user-attachments/assets/ed68bb72-1d28-45dc-b943-66ac6d63bec0)
+![](https://github.com/user-attachments/assets/b6463af3-4975-4110-b339-a8c3c47c82a0)
 
 <a href="https://lovebitez.atabook.org/">
-  <img src="https://github.com/user-attachments/assets/419ec7ef-144a-459c-941e-d1684421661d" width="145">
+  <img src="https://github.com/user-attachments/assets/f1a87f54-efad-4851-a279-8a01dd463b25" width="145">
 </a>
 
     
 <a href="https://rentry.co/knlfepIay">
-  <img src="https://github.com/user-attachments/assets/60265c12-2679-44f5-ac7c-5a1f2f59ec66" width="140">
+  <img src="https://github.com/user-attachments/assets/315da5b6-0e83-48c6-86ab-c3d9b0bda757" width="140">
 </a>
-<p align="center">$${\color{#a1807b} c+h \space always \space encouraged!}$$
+<p align="center">$${\color{#3f0d3f} c+h \space always \space encouraged!}$$
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Syne+Mono&pause=1000&color=97645f&center=true&vCenter=true&width=435&lines=Intertwine+for+the+first+time" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Syne+Mono&pause=1000&color=ce5173&center=true&vCenter=true&width=435&lines=Intertwine+for+the+first+time" alt="Typing SVG" />
   </a>
 
   <p align="center">
